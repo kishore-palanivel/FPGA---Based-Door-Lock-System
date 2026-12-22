@@ -2,6 +2,10 @@
 
 A digital door-lock prototype implemented in Verilog HDL on the Basys 3 FPGA. The design demonstrates password comparison, sequential logic, attempt counting, PWM servo control and automatic relocking without a microcontroller.
 
+## Hardware Demonstration
+
+[▶ Watch the FPGA door lock demonstration on LinkedIn](https://lnkd.in/p/duCEWSs4)
+
 ## Hardware and tools
 
 - Digilent Basys 3, Artix-7 XC7A35T-1CPG236C (Vivado part: `xc7a35tcpg236-1`)
