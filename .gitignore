@@ -1,0 +1,18 @@
+# Vivado generated files
+/build/
+.Xil/
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.wdb
+*.wcfg
+*.pb
+*.rpx
