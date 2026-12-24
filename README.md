@@ -4,6 +4,8 @@ A digital door-lock prototype implemented in Verilog HDL on the Basys 3 FPGA. Th
 
 ## Hardware Demonstration
 
+[▶ Watch the FPGA door lock demonstration (MP4)](demo/Outputvideo.mp4)
+
 [▶ Watch the FPGA door lock demonstration on LinkedIn](https://lnkd.in/p/duCEWSs4)
 
 ## Hardware and tools
@@ -44,6 +46,7 @@ flowchart LR
 | `constraints/doorlock.xdc` | Original pin assignments and clock constraint |
 | `scripts/create_project.tcl` | Recreate the Vivado project from source |
 | `docs/implementation.md` | Archived implementation results and limitations |
+| `demo/Outputvideo.mp4` | Hardware demonstration video |
 
 ## Build
 
